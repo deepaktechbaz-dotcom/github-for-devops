@@ -7,3 +7,6 @@ git remote add origin url
 git remote -v
 git remote set-url origin 
 git push origin master
+
+
+new changes 
