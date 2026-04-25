@@ -1,0 +1,9 @@
+git init
+git status
+git add filename
+git commit -m " "
+git restore
+git remote add origin url
+git remote -v
+git remote set-url origin 
+git push origin master
